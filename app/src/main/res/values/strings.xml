@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MultiTok</string>
+    <string name="accessibility_service_description">تنفيذ إيماءات تمرير متناوبة أثناء جلسة يبدؤها المستخدم صراحةً.</string>
+</resources>
